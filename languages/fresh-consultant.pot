@@ -1,0 +1,809 @@
+# Copyright (C) 2026 Dimah
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-08T04:01:02+00:00\n"
+"Project-Id-Version: Fresh Consultant 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/theme-wordpress\n"
+"X-Domain: fresh-consultant\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Fresh Consultant"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://example.com/fresh-consultant"
+msgstr ""
+
+#. Description of the theme
+#: style.css:6
+msgid "Classic WordPress theme untuk Fresh Consultant (PT Fresh Galang Mandiri). Dibangun dengan PHP, Tailwind CSS v4, dan JavaScript vanilla tanpa page builder."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Dimah"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://example.com"
+msgstr ""
+
+#: 404.php:13
+msgid "Halaman tidak ditemukan"
+msgstr ""
+
+#: 404.php:15
+msgid "Halaman yang Anda cari mungkin sudah dipindahkan atau tidak pernah ada."
+msgstr ""
+
+#: 404.php:18
+#: index.php:58
+msgid "Kembali ke Beranda"
+msgstr ""
+
+#: archive-pelatihan.php:10
+#: inc/cpt-pelatihan.php:20
+#: inc/cpt-pelatihan.php:21
+#: inc/cpt-pelatihan.php:31
+#: inc/cpt-pendaftaran.php:98
+#: template-parts/pelatihan/hero.php:21
+msgid "Pelatihan"
+msgstr ""
+
+#: archive-pelatihan.php:15
+#: template-parts/pelatihan/hero.php:18
+msgid "Breadcrumb"
+msgstr ""
+
+#: archive-pelatihan.php:16
+#: template-parts/pelatihan/hero.php:19
+msgid "Beranda"
+msgstr ""
+
+#. translators: %s: search query.
+#: archive-pelatihan.php:24
+#: index.php:18
+#, php-format
+msgid "Hasil pencarian: %s"
+msgstr ""
+
+#. translators: %d: number of results.
+#: archive-pelatihan.php:38
+#, php-format
+msgid "%d pelatihan ditemukan."
+msgstr ""
+
+#: archive-pelatihan.php:56
+msgid "Tidak ada pelatihan yang cocok"
+msgstr ""
+
+#: archive-pelatihan.php:58
+msgid "Coba kata kunci lain atau hapus beberapa filter."
+msgstr ""
+
+#: archive-pelatihan.php:61
+msgid "Lihat semua pelatihan"
+msgstr ""
+
+#: footer.php:40
+msgid "Terdaftar di"
+msgstr ""
+
+#: footer.php:43
+msgid "ALPK3 INDONESIA"
+msgstr ""
+
+#: footer.php:48
+msgid "Tersertifikasi"
+msgstr ""
+
+#: footer.php:57
+msgid "Navigasi footer"
+msgstr ""
+
+#: footer.php:58
+msgid "Navigasi"
+msgstr ""
+
+#: footer.php:73
+msgid "Butuh bantuan?"
+msgstr ""
+
+#: footer.php:82
+msgid "Kontak"
+msgstr ""
+
+#: footer.php:96
+#: inc/cpt-pendaftaran.php:71
+#: inc/cpt-pendaftaran.php:100
+#: inc/customizer.php:321
+#: page-pendaftaran.php:115
+msgid "Email"
+msgstr ""
+
+#. translators: %s: company name.
+#: footer.php:110
+#, php-format
+msgid "Copyright %1$s. %2$s"
+msgstr ""
+
+#: front-page.php:22
+#: inc/cpt-pelatihan.php:56
+#: inc/cpt-pelatihan.php:100
+#: template-parts/home/search-filter.php:17
+msgid "Sertifikasi"
+msgstr ""
+
+#: front-page.php:33
+#: inc/cpt-pelatihan.php:101
+msgid "Non Sertifikasi"
+msgstr ""
+
+#: header.php:24
+msgid "Lewati ke konten"
+msgstr ""
+
+#: header.php:49
+msgid "Menu utama"
+msgstr ""
+
+#: header.php:71
+msgid "Buka pencarian"
+msgstr ""
+
+#: header.php:79
+#: header.php:119
+msgid "Hubungi Kami"
+msgstr ""
+
+#: header.php:89
+msgid "Buka menu"
+msgstr ""
+
+#: header.php:105
+msgid "Menu mobile"
+msgstr ""
+
+#: inc/cpt-pelatihan.php:22
+msgid "Tambah Pelatihan"
+msgstr ""
+
+#: inc/cpt-pelatihan.php:23
+msgid "Tambah Pelatihan Baru"
+msgstr ""
+
+#: inc/cpt-pelatihan.php:24
+msgid "Edit Pelatihan"
+msgstr ""
+
+#: inc/cpt-pelatihan.php:25
+msgid "Pelatihan Baru"
+msgstr ""
+
+#: inc/cpt-pelatihan.php:26
+msgid "Lihat Pelatihan"
+msgstr ""
+
+#: inc/cpt-pelatihan.php:27
+#: template-parts/home/search-filter.php:45
+msgid "Cari Pelatihan"
+msgstr ""
+
+#: inc/cpt-pelatihan.php:28
+msgid "Belum ada pelatihan."
+msgstr ""
+
+#: inc/cpt-pelatihan.php:29
+msgid "Tidak ada pelatihan di trash."
+msgstr ""
+
+#: inc/cpt-pelatihan.php:30
+msgid "Semua Pelatihan"
+msgstr ""
+
+#: inc/cpt-pelatihan.php:48
+#: template-parts/home/search-filter.php:15
+msgid "Kategori"
+msgstr ""
+
+#: inc/cpt-pelatihan.php:52
+#: template-parts/home/search-filter.php:16
+#: template-parts/pelatihan/meta-bar.php:26
+msgid "Metode"
+msgstr ""
+
+#: inc/cpt-pelatihan.php:60
+#: template-parts/home/search-filter.php:18
+#: template-parts/pelatihan/meta-bar.php:31
+msgid "Lokasi"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:22
+#: inc/cpt-pendaftaran.php:23
+#: inc/cpt-pendaftaran.php:26
+msgid "Pendaftaran"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:24
+msgid "Lihat Pendaftaran"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:25
+msgid "Semua Pendaftaran"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:27
+msgid "Belum ada pendaftaran."
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:51
+#: page-pendaftaran.php:76
+msgid "Judul Pelatihan"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:56
+#: page-pendaftaran.php:80
+msgid "Jumlah Peserta"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:61
+#: page-pendaftaran.php:87
+msgid "Nama Perusahaan"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:66
+#: page-pendaftaran.php:102
+msgid "Nama Lengkap"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:76
+#: inc/cpt-pendaftaran.php:101
+#: page-pendaftaran.php:108
+msgid "No HP"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:81
+#: page-pendaftaran.php:128
+msgid "Pesan"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:97
+msgid "Nama"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:99
+msgid "Perusahaan"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:102
+msgid "Peserta"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:103
+msgid "Tanggal Masuk"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:157
+msgid "Detail Pendaftaran"
+msgstr ""
+
+#: inc/cpt-pendaftaran.php:184
+msgid "Halaman asal"
+msgstr ""
+
+#: inc/customizer.php:186
+msgid "LinkedIn"
+msgstr ""
+
+#: inc/customizer.php:187
+msgid "Instagram"
+msgstr ""
+
+#: inc/customizer.php:188
+msgid "Facebook"
+msgstr ""
+
+#: inc/customizer.php:189
+msgid "YouTube"
+msgstr ""
+
+#: inc/customizer.php:190
+msgid "TikTok"
+msgstr ""
+
+#: inc/customizer.php:221
+msgid "Fresh Consultant — Warna"
+msgstr ""
+
+#: inc/customizer.php:222
+msgid "Warna latar navbar (halaman dalam) dan warna aksen seluruh tema. Header transparan di beranda tetap mengikuti gambar hero."
+msgstr ""
+
+#: inc/customizer.php:241
+msgid "Warna latar navbar"
+msgstr ""
+
+#: inc/customizer.php:261
+msgid "Warna aksen"
+msgstr ""
+
+#: inc/customizer.php:270
+msgid "Fresh Consultant — Hero Beranda"
+msgstr ""
+
+#: inc/customizer.php:271
+msgid "Gambar latar diambil dari Appearance → Header. Isi teks di bawah untuk mengganti tulisan hero."
+msgstr ""
+
+#: inc/customizer.php:278
+msgid "Teks kecil di atas judul"
+msgstr ""
+
+#: inc/customizer.php:283
+msgid "Judul hero"
+msgstr ""
+
+#: inc/customizer.php:312
+msgid "Fresh Consultant — Informasi Perusahaan"
+msgstr ""
+
+#: inc/customizer.php:318
+msgid "Nama perusahaan"
+msgstr ""
+
+#: inc/customizer.php:319
+msgid "Alamat"
+msgstr ""
+
+#: inc/customizer.php:320
+msgid "Nomor telepon"
+msgstr ""
+
+#: inc/customizer.php:322
+msgid "URL tombol \"Hubungi Kami\""
+msgstr ""
+
+#: inc/customizer.php:353
+msgid "Fresh Consultant — Media Sosial"
+msgstr ""
+
+#: inc/customizer.php:389
+msgid "Fresh Consultant — Teks & Badge"
+msgstr ""
+
+#: inc/customizer.php:390
+msgid "Label tombol, judul section beranda, dan badge sertifikasi di footer."
+msgstr ""
+
+#: inc/customizer.php:397
+msgid "Label tombol \"Hubungi Kami\""
+msgstr ""
+
+#: inc/customizer.php:401
+msgid "Judul section Sertifikasi"
+msgstr ""
+
+#: inc/customizer.php:405
+msgid "Judul section Non Sertifikasi"
+msgstr ""
+
+#: inc/customizer.php:409
+msgid "Label badge footer"
+msgstr ""
+
+#: inc/customizer.php:413
+msgid "Teks badge footer"
+msgstr ""
+
+#: inc/form-handler.php:94
+msgid "Judul pelatihan wajib diisi."
+msgstr ""
+
+#: inc/form-handler.php:96
+msgid "Judul pelatihan maksimal 150 karakter."
+msgstr ""
+
+#: inc/form-handler.php:100
+msgid "Nama perusahaan wajib diisi."
+msgstr ""
+
+#: inc/form-handler.php:104
+msgid "Nama lengkap wajib diisi."
+msgstr ""
+
+#: inc/form-handler.php:106
+msgid "Nama lengkap maksimal 100 karakter."
+msgstr ""
+
+#: inc/form-handler.php:110
+msgid "Email wajib diisi."
+msgstr ""
+
+#: inc/form-handler.php:112
+msgid "Format email tidak valid."
+msgstr ""
+
+#: inc/form-handler.php:117
+msgid "Jumlah peserta harus berupa angka."
+msgstr ""
+
+#: inc/form-handler.php:122
+msgid "Jumlah peserta antara 1 sampai 500."
+msgstr ""
+
+#: inc/form-handler.php:128
+msgid "Nomor HP tidak valid."
+msgstr ""
+
+#: inc/form-handler.php:132
+msgid "Pesan maksimal 2000 karakter."
+msgstr ""
+
+#. translators: %s: training title.
+#: inc/form-handler.php:187
+#, php-format
+msgid "[Pendaftaran] %s"
+msgstr ""
+
+#: inc/form-handler.php:275
+msgid "Sesi formulir kedaluwarsa. Muat ulang halaman lalu coba lagi."
+msgstr ""
+
+#: inc/form-handler.php:280
+msgid "Pengiriman formulir ditolak."
+msgstr ""
+
+#: inc/form-handler.php:285
+msgid "Terlalu banyak pengiriman. Coba lagi nanti."
+msgstr ""
+
+#: inc/form-handler.php:294
+msgid "Periksa kembali isian yang ditandai."
+msgstr ""
+
+#: inc/form-handler.php:305
+msgid "Pendaftaran gagal disimpan. Silakan coba lagi."
+msgstr ""
+
+#: inc/form-handler.php:311
+msgid "Pendaftaran terkirim. Tim kami akan menghubungi Anda."
+msgstr ""
+
+#: inc/meta-pelatihan.php:26
+#: template-parts/pelatihan/overview.php:20
+msgid "Modul yang Dipelajari"
+msgstr ""
+
+#: inc/meta-pelatihan.php:27
+msgid "Satu kelompok per baris: Nama Kelompok :: Item 1; Item 2; Item 3"
+msgstr ""
+
+#: inc/meta-pelatihan.php:30
+#: template-parts/pelatihan/overview.php:21
+msgid "Persyaratan Peserta"
+msgstr ""
+
+#: inc/meta-pelatihan.php:31
+msgid "Satu persyaratan per baris."
+msgstr ""
+
+#: inc/meta-pelatihan.php:34
+#: template-parts/pelatihan/overview.php:22
+#: template-parts/pelatihan/tabs.php:20
+msgid "Fasilitas"
+msgstr ""
+
+#: inc/meta-pelatihan.php:35
+msgid "Satu fasilitas per baris."
+msgstr ""
+
+#: inc/meta-pelatihan.php:38
+#: template-parts/pelatihan/overview.php:23
+#: template-parts/pelatihan/tabs.php:21
+msgid "Training Method"
+msgstr ""
+
+#: inc/meta-pelatihan.php:39
+msgid "Satu metode per baris."
+msgstr ""
+
+#: inc/meta-pelatihan.php:42
+#: template-parts/pelatihan/overview.php:24
+msgid "Jadwal Pelatihan Tersedia"
+msgstr ""
+
+#: inc/meta-pelatihan.php:43
+msgid "Satu jadwal per baris: Tanggal | Tempat | Kota"
+msgstr ""
+
+#: inc/meta-pelatihan.php:54
+msgid "Detail Pelatihan"
+msgstr ""
+
+#: inc/meta-pelatihan.php:72
+msgid "Tanggal mulai"
+msgstr ""
+
+#: inc/meta-pelatihan.php:73
+msgid "Tanggal selesai"
+msgstr ""
+
+#: inc/meta-pelatihan.php:85
+msgid "Badge sertifikasi"
+msgstr ""
+
+#: inc/meta-pelatihan.php:86
+msgid "Tersertifikat Kompetensi KEMNAKER RI (Lulus Ujian Evaluasi)"
+msgstr ""
+
+#: inc/meta-pelatihan.php:90
+msgid "Lokasi (teks bebas)"
+msgstr ""
+
+#: inc/meta-pelatihan.php:91
+msgid "Dipakai bila taxonomy Lokasi kosong"
+msgstr ""
+
+#: inc/pelatihan.php:206
+msgid "Navigasi halaman pelatihan"
+msgstr ""
+
+#: inc/pelatihan.php:213
+#: inc/template-tags.php:66
+msgid "Sebelumnya"
+msgstr ""
+
+#: inc/pelatihan.php:237
+#: inc/template-tags.php:67
+msgid "Berikutnya"
+msgstr ""
+
+#: inc/setup.php:51
+msgid "Menu Utama"
+msgstr ""
+
+#: inc/setup.php:52
+msgid "Menu Footer"
+msgstr ""
+
+#: inc/template-tags.php:68
+msgid "Navigasi halaman"
+msgstr ""
+
+#: index.php:22
+msgid "Artikel Terbaru"
+msgstr ""
+
+#: index.php:53
+msgid "Belum ada konten"
+msgstr ""
+
+#: index.php:55
+msgid "Konten yang Anda cari belum tersedia. Silakan kembali ke beranda atau gunakan pencarian."
+msgstr ""
+
+#. Template Name of the theme
+#: page-pendaftaran.php:3
+#: page-pendaftaran.php:24
+msgid "Pendaftaran Pelatihan"
+msgstr ""
+
+#: page-pendaftaran.php:26
+msgid "Lengkapi data secara bertahap"
+msgstr ""
+
+#: page-pendaftaran.php:36
+msgid "Daftarkan kebutuhan pelatihan Anda"
+msgstr ""
+
+#: page-pendaftaran.php:46
+msgid "Langkah 1 dari 3"
+msgstr ""
+
+#: page-pendaftaran.php:47
+msgid "Kebutuhan Pelatihan"
+msgstr ""
+
+#: page-pendaftaran.php:65
+#: template-parts/pelatihan/sidebar-form.php:65
+msgid "Jangan diisi"
+msgstr ""
+
+#: page-pendaftaran.php:70
+msgid "Kebutuhan pelatihan"
+msgstr ""
+
+#: page-pendaftaran.php:72
+msgid "Informasi Pelatihan"
+msgstr ""
+
+#: page-pendaftaran.php:77
+msgid "Masukan judul pelatihan"
+msgstr ""
+
+#: page-pendaftaran.php:81
+msgid "Contoh : 10 Peserta"
+msgstr ""
+
+#: page-pendaftaran.php:90
+msgid "Masukan nama perusahaan"
+msgstr ""
+
+#: page-pendaftaran.php:95
+msgid "Data peserta"
+msgstr ""
+
+#: page-pendaftaran.php:97
+msgid "Data Peserta"
+msgstr ""
+
+#: page-pendaftaran.php:105
+msgid "Masukan nama lengkap Anda"
+msgstr ""
+
+#: page-pendaftaran.php:109
+msgid "Masukan nomor HP Anda"
+msgstr ""
+
+#: page-pendaftaran.php:118
+msgid "Masukan email Anda"
+msgstr ""
+
+#: page-pendaftaran.php:123
+msgid "Pesan tambahan"
+msgstr ""
+
+#: page-pendaftaran.php:125
+msgid "Pesan Tambahan"
+msgstr ""
+
+#: page-pendaftaran.php:129
+msgid "Tulis pesan Anda"
+msgstr ""
+
+#: page-pendaftaran.php:137
+msgid "Kembali"
+msgstr ""
+
+#: page-pendaftaran.php:140
+msgid "Selanjutnya"
+msgstr ""
+
+#: page-pendaftaran.php:143
+msgid "Kirim Pendaftaran"
+msgstr ""
+
+#: searchform.php:12
+msgid "Cari:"
+msgstr ""
+
+#: searchform.php:18
+#: template-parts/home/search-filter.php:39
+msgid "Cari pelatihan atau kompetensi..."
+msgstr ""
+
+#: searchform.php:23
+msgid "Cari"
+msgstr ""
+
+#: single-pelatihan.php:29
+msgid "Formulir pendaftaran"
+msgstr ""
+
+#: single-pelatihan.php:35
+msgid "Daftar Pelatihan"
+msgstr ""
+
+#: template-parts/home/pelatihan-section.php:25
+msgid "Belum ada pelatihan pada bagian ini."
+msgstr ""
+
+#: template-parts/home/search-filter.php:26
+msgid "Pencarian pelatihan"
+msgstr ""
+
+#: template-parts/home/search-filter.php:33
+msgid "Cari pelatihan"
+msgstr ""
+
+#: template-parts/home/search-filter.php:55
+#: template-parts/home/search-filter.php:57
+msgid "Urutkan"
+msgstr ""
+
+#: template-parts/home/search-filter.php:58
+msgid "Terbaru"
+msgstr ""
+
+#: template-parts/home/search-filter.php:59
+msgid "Judul A–Z"
+msgstr ""
+
+#: template-parts/pelatihan/hero.php:38
+#: template-parts/pelatihan/sidebar-form.php:27
+msgid "Daftar Pelatihan Sekarang"
+msgstr ""
+
+#: template-parts/pelatihan/meta-bar.php:21
+#: template-parts/pelatihan/overview.php:122
+msgid "Tanggal"
+msgstr ""
+
+#: template-parts/pelatihan/overview.php:28
+msgid "Tentang Pelatihan"
+msgstr ""
+
+#: template-parts/pelatihan/overview.php:70
+msgid "Detail modul belum diisi."
+msgstr ""
+
+#: template-parts/pelatihan/overview.php:78
+msgid "Modul pelatihan belum diisi."
+msgstr ""
+
+#: template-parts/pelatihan/overview.php:106
+msgid "Belum ada data."
+msgstr ""
+
+#: template-parts/pelatihan/overview.php:123
+msgid "Tempat"
+msgstr ""
+
+#: template-parts/pelatihan/overview.php:124
+msgid "Kota"
+msgstr ""
+
+#: template-parts/pelatihan/overview.php:141
+msgid "Jadwal belum tersedia. Hubungi kami untuk jadwal terdekat."
+msgstr ""
+
+#: template-parts/pelatihan/related.php:40
+msgid "Pelatihan yang Mungkin Anda Butuhkan"
+msgstr ""
+
+#. translators: %s: field label.
+#: template-parts/pelatihan/sidebar-form.php:78
+#, php-format
+msgid "Isi %s"
+msgstr ""
+
+#. translators: %s: field label.
+#: template-parts/pelatihan/sidebar-form.php:83
+#, php-format
+msgid "Masukan %s"
+msgstr ""
+
+#: template-parts/pelatihan/sidebar-form.php:112
+msgid "Contoh: 10 Peserta"
+msgstr ""
+
+#: template-parts/pelatihan/tabs.php:17
+msgid "Overview"
+msgstr ""
+
+#: template-parts/pelatihan/tabs.php:18
+msgid "Kurikulum"
+msgstr ""
+
+#: template-parts/pelatihan/tabs.php:19
+msgid "Persyaratan"
+msgstr ""
+
+#: template-parts/pelatihan/tabs.php:22
+msgid "Jadwal"
+msgstr ""
+
+#: template-parts/pelatihan/tabs.php:25
+msgid "Bagian pelatihan"
+msgstr ""

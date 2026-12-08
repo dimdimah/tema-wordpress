@@ -1,0 +1,21 @@
+/*
+Theme Name: Fresh Consultant
+Theme URI: https://example.com/fresh-consultant
+Author: Dimah
+Author URI: https://example.com
+Description: Classic WordPress theme untuk Fresh Consultant (PT Fresh Galang Mandiri). Dibangun dengan PHP, Tailwind CSS v4, dan JavaScript vanilla tanpa page builder.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: fresh-consultant
+Tags: custom-logo, custom-menu, featured-images, translation-ready
+*/
+
+/*
+ * Catatan: gaya tema sepenuhnya dikompilasi dari src/input.css ke
+ * assets/css/main.css dan dimuat lewat wp_enqueue_scripts (inc/enqueue.php).
+ * File ini hanya dipakai WordPress untuk membaca header tema.
+ */
